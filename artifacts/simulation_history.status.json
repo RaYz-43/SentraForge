@@ -1,0 +1,10 @@
+{
+  "csv_path": "artifacts\\simulation_history.csv",
+  "records_used": 168,
+  "model_path": "artifacts\\simulation_learning.joblib",
+  "retrained": true,
+  "last_retrained_at": "2026-04-27T13:37:58.085063+00:00",
+  "model_confidence_trend": "improving",
+  "session_count": 49,
+  "healthy": true
+}
